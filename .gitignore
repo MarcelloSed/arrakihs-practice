@@ -19,3 +19,5 @@ gaussian.png
 # Log files
 *.log
 
+# Automatically generated results
+results/

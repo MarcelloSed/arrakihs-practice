@@ -1,14 +1,16 @@
+
 # Scientific Computing Practice
 
-A small scientific computing project developed in Python.
+A small Python project for numerical integration and
+scientific software development practice.
 
 ## Description
 
-The program evaluates the definite integral of exp(-x²) between
-0 and 2 using Simpson's method and compares the numerical result
-with its analytical expression involving the error function.
+The program integrates sin²(x) over a user-defined interval
+using the composite Simpson's rule.
 
-It also generates a plot of the integrand.
+It compares the numerical result with the analytical integral,
+reports absolute and relative errors, and saves a plot.
 
 ## Requirements
 
@@ -32,15 +34,37 @@ Install the dependencies:
 python -m pip install -r requirements.txt
 ```
 
-## Execution
+## Usage
 
-Run:
+Default execution:
 
 ```bash
 python analysis.py
 ```
 
-## Output
+Custom parameters:
 
-The program prints the numerical integral, its reference value,
-and the absolute error. It also saves a plot as gaussian.png.
+```bash
+python analysis.py --n-points 101 --xmin 0 --xmax 3.141592653589793 --output results/test.png
+```
+
+Show available options:
+
+```bash
+python analysis.py --help
+```
+
+## Outputs
+
+The program prints the numerical and analytical integrals,
+the grid spacing, and absolute and relative errors.
+
+A PNG plot is saved to the selected output path.
+
+## Project structure
+
+- `analysis.py`: numerical integration and CLI
+- `requirements.txt`: Python dependencies
+- `.gitignore`: excluded files and directories
+- `README.md`: project documentation
+
