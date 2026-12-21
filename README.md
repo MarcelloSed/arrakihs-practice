@@ -68,3 +68,41 @@ A PNG plot is saved to the selected output path.
 - `.gitignore`: excluded files and directories
 - `README.md`: project documentation
 
+## FITS Pipeline
+
+The project also includes a small pipeline for simulated
+astronomical images.
+
+The pipeline generates a Gaussian source with constant
+background and Gaussian noise, stores it as FITS data,
+estimates the background using sigma-clipped statistics,
+and saves a background-subtracted FITS image.
+
+### Run a simulation
+
+```bash
+python fits_pipeline.py simulate --size 128 --seed 1 --output results/raw_1.fits
+```
+
+### Reduce an image
+
+```bash
+python fits_pipeline.py reduce --input results/raw_1.fits --output results/reduced_1.fits
+```
+
+### Run the complete workflow
+
+```bash
+bash run_pipeline.sh
+```
+
+### Run automated tests
+
+```bash
+python -m pytest -q
+```
+
+### Important note
+
+This is an educational example using synthetic data.
+It is not a calibrated astronomical reduction pipeline.
