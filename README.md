@@ -1,8 +1,6 @@
+# Scientific Python Workflows
 
-# Scientific Computing Practice
-
-A small Python project for numerical integration and
-scientific software development practice.
+Hands-on practice in scientific Python, numerical methods, FITS data processing, Git, Bash automation and basic software testing.
 
 ## Description
 
