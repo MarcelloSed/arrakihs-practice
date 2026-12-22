@@ -15,10 +15,8 @@ __pycache__/
 # Generated outputs
 signal.png
 gaussian.png
+results/
 
 # Log files
 *.log
 
-# Automatically generated results
-results/
-*.pyc

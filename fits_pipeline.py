@@ -125,9 +125,13 @@ def main() -> None:
 
     elif args.command == "reduce":
 
-        if not args.input.is_file():
-            parser.error(f"Input file not found: {args.input}")
+        # Prevent accidental overwriting of the input FITS file
+        if args.input.resolve() == args.output.resolve():
+            parser.error("Input and output paths must be different.")
 
+        if not args.input.is_file():
+            parser.error(f"Input file not found: {args.input}"
+    )
         with fits.open(args.input) as hdul:
 
             if hdul[0].data is None:

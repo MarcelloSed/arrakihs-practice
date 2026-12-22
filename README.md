@@ -12,10 +12,12 @@ reports absolute and relative errors, and saves a plot.
 
 ## Requirements
 
-- Python
+- Python 3 (developed with Python 3.15.3 on macOS)
 - NumPy
 - SciPy
 - Matplotlib
+- Astropy
+- pytest
 
 ## Installation
 
@@ -61,7 +63,10 @@ A PNG plot is saved to the selected output path.
 
 ## Project structure
 
-- `analysis.py`: numerical integration and CLI
+- `analysis.py`: numerical integration and command-line interface
+- `fits_pipeline.py`: synthetic FITS image simulation and background subtraction
+- `run_pipeline.sh`: Bash automation of the FITS workflow and tests
+- `tests/test_fits_pipeline.py`: automated tests using pytest
 - `requirements.txt`: Python dependencies
 - `.gitignore`: excluded files and directories
 - `README.md`: project documentation
@@ -104,3 +109,6 @@ python -m pytest -q
 
 This is an educational example using synthetic data.
 It is not a calibrated astronomical reduction pipeline.
+This repository documents guided, hands-on exercises undertaken
+to develop familiarity with scientific Python workflows.
+It is intended for learning purposes, not production use.
